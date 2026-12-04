@@ -1,0 +1,18 @@
+# Secrets
+.env
+
+# Local data and generated indexes
+my_data/
+index_my/
+my_data_example/.DS_Store
+
+# Python environments and caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Build and editor files
+*.egg-info/
+.pytest_cache/
+.vscode/

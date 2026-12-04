@@ -1,0 +1,5 @@
+rank,champion,role,tier,pick_rate,win_rate,ban_rate,sample_period,trend_hint,source_title
+1,Aatrox,TOP,S+,1.42,52.8,3.1,2026-11-25~2026-12-01,패치 전후 라인 주도력 유지 가능성,OP.GG 티어 요약 샘플
+2,Ahri,MID,S,8.75,50.6,1.8,2026-11-25~2026-12-01,소폭 하락 가능성,OP.GG 티어 요약 샘플
+3,Kai'Sa,BOT,S+,10.21,51.9,4.6,2026-11-25~2026-12-01,소폭 상승 가능성,OP.GG 티어 요약 샘플
+4,Lee Sin,JUNGLE,S+,7.42,50.9,12.3,2026-11-25~2026-12-01,변동 제한적,OP.GG 티어 요약 샘플
